@@ -1,0 +1,37 @@
+<script type="text/x-handlebars" data-template-name="header-contents">
+  <div class="wrap header-contents-wrap">
+    <div class="header-logo">
+      {{home-logo}}
+    </div>
+    <div class="header-nav">
+      {{#if site.top_menu}}
+        {{navigation-bar menu=site.top_menu}}
+      {{/if}}
+    </div>
+    <div class="header-right-side">
+      <div class="header-icons">
+        {{d-icon "search"}}
+        {{#if currentUser}}
+          {{d-icon "user"}}
+        {{else}}
+          <a href="/login" class="login-button">{{i18n "login"}}</a>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</script>
+
+<style>
+  .d-header {
+    border-bottom: 1px solid var(--header_background-darker-10);
+  }
+  .header-contents-wrap {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 0 1em;
+  }
+  .header-nav {
+    justify-self: center;
+  }
+</style>

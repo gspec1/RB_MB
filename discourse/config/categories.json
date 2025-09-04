@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "name": "Scripting Support",
+      "slug": "scripting-support",
+      "description": "Get help with scripting, from basic concepts to complex systems.",
+      "color": "F1592A",
+      "text_color": "FFFFFF"
+    },
+    {
+      "name": "Building & Studio",
+      "slug": "building-studio",
+      "description": "Questions and discussions about building, level design, and using the Studio editor.",
+      "color": "00A2E8",
+      "text_color": "FFFFFF"
+    },
+    {
+      "name": "UI-UX",
+      "slug": "ui-ux",
+      "description": "For all things related to user interface design and user experience.",
+      "color": "A349A4",
+      "text_color": "FFFFFF"
+    },
+    {
+      "name": "Show & Tell",
+      "slug": "show-and-tell",
+      "description": "Showcase your projects, get feedback, and see what others are creating.",
+      "color": "3fba3c",
+      "text_color": "FFFFFF"
+    },
+    {
+      "name": "Resources",
+      "slug": "resources",
+      "description": "Share and discover useful resources like code snippets, templates, and tools.",
+      "color": "888888",
+      "text_color": "FFFFFF"
+    }
+  ]
+}
